@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "cookingtime": 600,
+  "ingredient": "friendsandfoes:crab_claw",
+  "result": {
+    "id": "ecologics:crab_meat"
+  }
+}

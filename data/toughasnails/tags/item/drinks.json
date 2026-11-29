@@ -13,6 +13,9 @@
     "rusticdelight:coffee",
     "ubesdelight:halo_halo",
     "ubesdelight:milk_tea_ube",
-    "brewery:drink_bottle"
+    "brewery:drink_bottle",
+    "ecologics:tropical_stew",
+    "ecologics:coconut_slice",
+    "#c:foods/soup"
   ]
 }

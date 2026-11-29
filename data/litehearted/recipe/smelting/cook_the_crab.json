@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.3,
+  "ingredient": "friendsandfoes:crab_claw",
+  "result": {
+    "id": "ecologics:crab_meat"
+  }
+}
