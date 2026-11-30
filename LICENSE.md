@@ -13,7 +13,7 @@ You ARE NOT allowed to...
 - Make a malicious fork of this project with the intent to harm any property of any individual or individuals (Aka turn this into malware)
 - Publish a fork of this project on curseforge, I do not want LiteHearted (Beyond its abandoned copy) on curseforge In any form
 - Pretend to be related to this project directly if you are in fact not
-- Port LiteHearted to bedrock edition and put it on the marketplace, unless said ports full version is available for $0.00 (or equivalent conversion) Also known as it costs nothing to use play and enjoy for ALL users FOREVER
+- Port LiteHearted to bedrock edition and put it on the marketplace (or any other store), unless said ports full version is available for $0.00 (or equivalent conversion) Also known as it costs nothing to use play and enjoy for ALL users FOREVER
 - Make a carbon copy (Insanely similar to LiteHearted, if someone can look at it and say 'wait thats just LiteHearted' then its not allowed) bedrock version of LiteHearted and put it on the marketplace under a different name
 - Use this project in a pay to win minecraft server (Any transactions on said server are only allowed to be exclusively cosmetic, any form of buying items/buffs/status effects for oneself/others, even if they are your own custom items exclusive to the server is strictly forbidden)
 
