@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "cookingtime": 600,
+  "ingredient": "#sealife:fishes",
+  "result": {
+    "id": "minecraft:cooked_cod",
+    "components": {
+      "minecraft:item_model": "litehearted:cooked_fish"
+    }
+  }
+}

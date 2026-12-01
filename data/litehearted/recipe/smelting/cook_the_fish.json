@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.3,
+  "ingredient": "#sealife:fishes",
+  "result": {
+    "id": "minecraft:cooked_cod",
+    "components": {
+      "minecraft:item_model": "litehearted:cooked_fish"
+    }
+  }
+}
