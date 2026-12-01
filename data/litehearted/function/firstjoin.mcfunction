@@ -3,7 +3,8 @@ schedule function litehearted:send_discord 10s replace
 
 #Schedules the checks
 schedule function litehearted:five_seconds 5s replace
-schedule function litehearted:one_second 5s replace
+schedule function litehearted:one_second 1s replace
+schedule function litehearted:one_tick 1t replace
 
 
 #Set default stellarity values
@@ -11,7 +12,6 @@ scoreboard players set #stellarity.config stellarity.config.boss_status_messages
 scoreboard players set #stellarity.config stellarity.config.enable_dragon_screenshake 1
 scoreboard players set #stellarity.config stellarity.config.always_generate_egg 1
 scoreboard players set #stellarity.config stellarity.config.join_message 0
-scoreboard players set #stellarity.config stellarity.config.track_loop_delay.dragon 4000
 
 #Sets default true ending values
 scoreboard players set @s trueEnding_settings.dragonhealth 500
