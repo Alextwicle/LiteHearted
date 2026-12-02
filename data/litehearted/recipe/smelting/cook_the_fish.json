@@ -7,7 +7,11 @@
   "result": {
     "id": "minecraft:cooked_cod",
     "components": {
-      "minecraft:item_model": "litehearted:cooked_fish"
+      "minecraft:item_model": "litehearted:cooked_fish",
+      "minecraft:custom_name": {
+        "text": "Cooked Fish",
+        "italic": false
+      }
     }
   }
 }
