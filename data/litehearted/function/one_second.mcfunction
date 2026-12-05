@@ -1,6 +1,11 @@
 #Create nope to spam scoreboard
 scoreboard objectives add nopetospam dummy nopetospam
 
+#Tile damage section
+
+#Woodcutter hurts
+execute as @e[type=!#stonecutter_damage:blacklist] at @s if block ~ ~-0.05 ~ nemos_woodcutter:woodcutter run damage @s 1 stonecutter_damage:stonecutter at ~ ~-0.05 ~
+
 #Boss titles section
 
 #The wither
