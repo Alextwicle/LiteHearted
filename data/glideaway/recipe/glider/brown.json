@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "intotheskies:glider",
+  "key": {
+    "i": "eternalnether:withered_bone",
+    "p": "minecraft:phantom_membrane",
+    "w": "minecraft:brown_wool"
+  },
+  "pattern": [
+    "pww",
+    "ipw",
+    " ip"
+  ],
+  "result": {
+    "components": {
+      "minecraft:dyed_color": -8170446
+    },
+    "id": "glideaway:hang_glider"
+  }
+}
