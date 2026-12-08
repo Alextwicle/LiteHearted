@@ -529,98 +529,98 @@
 	},
 	"twmo60mptgrqszly": {
 		"definition": "arcane_tier_1_passive_1",
-		"x": -224,
-		"y": -288,
+		"x": -416,
+		"y": -480,
 		"root": false
 	},
 	"pmon10igl1f1pnzv": {
 		"definition": "arcane_tier_1_passive_2",
-		"x": -288,
-		"y": -224,
+		"x": -480,
+		"y": -416,
 		"root": false
 	},
 	"wiqn09i90gwwc89y": {
 		"definition": "archer_tier_1_passive_1",
-		"x": -352,
+		"x": -608,
 		"y": -64,
 		"root": false
 	},
 	"jpq3xacb8fxnhqvi": {
 		"definition": "archer_tier_1_passive_2",
-		"x": -352,
+		"x": -608,
 		"y": 64,
 		"root": false
 	},
 	"suauqn7hhjvp79j3": {
 		"definition": "fire_tier_1_passive_1",
 		"x": -64,
-		"y": -352,
+		"y": -608,
 		"root": false
 	},
 	"p3xv5rd79dchk5wf": {
 		"definition": "fire_tier_1_passive_2",
 		"x": 64,
-		"y": -352,
+		"y": -608,
 		"root": false
 	},
 	"g9l3s0uywugex26k": {
 		"definition": "frost_tier_1_passive_1",
-		"x": 224,
-		"y": -288,
+		"x": 416,
+		"y": -480,
 		"root": false
 	},
 	"3ovfrgts4gkcrapy": {
 		"definition": "frost_tier_1_passive_2",
-		"x": 288,
-		"y": -224,
+		"x": 480,
+		"y": -416,
 		"root": false
 	},
 	"etbuxojruki4bs9d": {
 		"definition": "paladin_tier_1_passive_1",
-		"x": 288,
-		"y": 224,
+		"x": 480,
+		"y": 416,
 		"root": false
 	},
 	"grb6co8rwtojsqor": {
 		"definition": "paladin_tier_1_passive_2",
-		"x": 224,
-		"y": 288,
+		"x": 416,
+		"y": 480,
 		"root": false
 	},
 	"987l8h802v6tcf55": {
 		"definition": "priest_tier_1_passive_1",
-		"x": 352,
+		"x": 608,
 		"y": 64,
 		"root": false
 	},
 	"trjjuloqmwf35iin": {
 		"definition": "priest_tier_1_passive_2",
-		"x": 352,
+		"x": 608,
 		"y": -64,
 		"root": false
 	},
 	"hnrmrznkgxcdsqg2": {
 		"definition": "rogue_tier_1_passive_1",
-		"x": -224,
-		"y": 288,
+		"x": -416,
+		"y": 480,
 		"root": false
 	},
 	"fwlm0nhpcc9fg8d8": {
 		"definition": "rogue_tier_1_passive_2",
-		"x": -288,
-		"y": 224,
+		"x": -480,
+		"y": 416,
 		"root": false
 	},
 	"cpp22ngwc9slihtx": {
 		"definition": "warrior_tier_1_passive_1",
 		"x": -64,
-		"y": 352,
+		"y": 608,
 		"root": false
 	},
 	"mh4yvctfnt2ttc6q": {
 		"definition": "warrior_tier_1_passive_2",
 		"x": 64,
-		"y": 352,
+		"y": 608,
 		"root": false
 	},
 	"6ma8mz0gb7m32rq0": {
@@ -745,14 +745,14 @@
 	},
 	"zmf49hrazmfthaw7": {
 		"definition": "fortune+0.1",
-		"x": -416,
-		"y": 384,
+		"x": -384,
+		"y": 416,
 		"root": false
 	},
 	"1zhebyb9n6ube28x": {
 		"definition": "luck+0.25",
-		"x": -384,
-		"y": 416,
+		"x": -416,
+		"y": 384,
 		"root": false
 	},
 	"555h5wpfpe27jezl": {
@@ -817,98 +817,98 @@
 	},
 	"ix5hk5q2nl2ynmsx": {
 		"definition": "arcane_tier_2_passive_1",
-		"x": -480,
-		"y": -416,
+		"x": -864,
+		"y": -800,
 		"root": false
 	},
 	"3uegvqkclmlcveht": {
 		"definition": "arcane_tier_2_passive_2",
-		"x": -416,
-		"y": -480,
+		"x": -800,
+		"y": -864,
 		"root": false
 	},
 	"wop1s9umsd60c4gs": {
 		"definition": "archer_tier_2_passive_1",
-		"x": -608,
+		"x": -1120,
 		"y": -64,
 		"root": false
 	},
 	"sovsxdmhctkf2a9l": {
 		"definition": "archer_tier_2_passive_2",
-		"x": -608,
+		"x": -1120,
 		"y": 64,
 		"root": false
 	},
 	"d7hpbz7vxtjy84i0": {
 		"definition": "fire_tier_2_passive_1",
 		"x": -64,
-		"y": -608,
+		"y": -1120,
 		"root": false
 	},
 	"2hq7q9foqs65wdv5": {
 		"definition": "fire_tier_2_passive_2",
 		"x": 64,
-		"y": -608,
+		"y": -1120,
 		"root": false
 	},
 	"n7x67f5s4kdz8vy9": {
 		"definition": "frost_tier_2_passive_1",
-		"x": 416,
-		"y": -480,
+		"x": 800,
+		"y": -864,
 		"root": false
 	},
 	"rzksiy8ceinzzckq": {
 		"definition": "frost_tier_2_passive_2",
-		"x": 480,
-		"y": -416,
+		"x": 864,
+		"y": -800,
 		"root": false
 	},
 	"nwmd15h4wm0n8cy0": {
 		"definition": "paladin_tier_2_passive_1",
-		"x": 480,
-		"y": 416,
+		"x": 864,
+		"y": 800,
 		"root": false
 	},
 	"keaibpka6zctefdl": {
 		"definition": "paladin_tier_2_passive_2",
-		"x": 416,
-		"y": 480,
+		"x": 800,
+		"y": 864,
 		"root": false
 	},
 	"sk201dcm39g1u8as": {
 		"definition": "priest_tier_2_passive_1",
-		"x": 608,
+		"x": 1120,
 		"y": 64,
 		"root": false
 	},
 	"eran3swznh0n1ufk": {
 		"definition": "priest_tier_2_passive_2",
-		"x": 608,
+		"x": 1120,
 		"y": -64,
 		"root": false
 	},
 	"ws7xsq6he669niso": {
 		"definition": "rogue_tier_2_passive_2",
-		"x": -416,
-		"y": 480,
+		"x": -800,
+		"y": 864,
 		"root": false
 	},
 	"rx26ezyvwx3yidn0": {
 		"definition": "rogue_tier_2_passive_1",
-		"x": -480,
-		"y": 416,
+		"x": -864,
+		"y": 800,
 		"root": false
 	},
 	"0hogrl8jz5rvovb3": {
 		"definition": "warrior_tier_2_passive_1",
 		"x": -64,
-		"y": 608,
+		"y": 1120,
 		"root": false
 	},
 	"qlty33y1ju6v6hky": {
 		"definition": "warrior_tier_2_passive_2",
 		"x": 64,
-		"y": 608,
+		"y": 1120,
 		"root": false
 	},
 	"6z4xh6jdsjxzit09": {
@@ -985,14 +985,14 @@
 	},
 	"onen212hjagvtcxg": {
 		"definition": "luck+0.25",
-		"x": -512,
-		"y": 480,
+		"x": -480,
+		"y": 512,
 		"root": false
 	},
 	"lcyeo0dq5nkrqhom": {
 		"definition": "fortune+0.1",
-		"x": -480,
-		"y": 512,
+		"x": -512,
+		"y": 480,
 		"root": false
 	},
 	"akjci58n3qv1ckrs": {
@@ -1153,38 +1153,38 @@
 	},
 	"55nfjtin9b3btrix": {
 		"definition": "arcane_tier_2_spell_1_modifier_2",
-		"x": -672,
-		"y": -544,
+		"x": -256,
+		"y": -192,
 		"root": false
 	},
 	"yjglwm57fvs9g1ji": {
 		"definition": "arcane_tier_2_spell_1_modifier_1",
-		"x": -736,
-		"y": -608,
+		"x": -320,
+		"y": -256,
 		"root": false
 	},
 	"cgwm2ops7xewinrs": {
 		"definition": "arcane_tier_2_spell_1_root",
-		"x": -672,
-		"y": -608,
+		"x": -288,
+		"y": -224,
 		"root": false
 	},
 	"a63gruhesc2lux1h": {
 		"definition": "arcane_tier_2_spell_2_modifier_1",
-		"x": -608,
-		"y": -736,
+		"x": -256,
+		"y": -320,
 		"root": false
 	},
 	"j1pbxi46lgefoyhb": {
 		"definition": "arcane_tier_2_spell_2_modifier_2",
-		"x": -544,
-		"y": -672,
+		"x": -192,
+		"y": -256,
 		"root": false
 	},
 	"iq4wr1bxeslo28qu": {
 		"definition": "arcane_tier_2_spell_2_root",
-		"x": -608,
-		"y": -672,
+		"x": -224,
+		"y": -288,
 		"root": false
 	},
 	"tu2ozpar1na3gvk0": {
@@ -1225,14 +1225,14 @@
 	},
 	"tmtq9rlpw1ywh3mz": {
 		"definition": "arcane_tier_3_passive_1",
-		"x": -800,
-		"y": -864,
+		"x": -1216,
+		"y": -1280,
 		"root": false
 	},
 	"q8p0cvchbm1rgttw": {
 		"definition": "arcane_tier_3_passive_2",
-		"x": -864,
-		"y": -800,
+		"x": -1280,
+		"y": -1216,
 		"root": false
 	},
 	"5yjtfvjqh010tslf": {
@@ -1285,38 +1285,38 @@
 	},
 	"07hj9bybfbvbbjvk": {
 		"definition": "arcane_tier_4_spell_1_modifier_1",
-		"x": -1344,
-		"y": -1248,
+		"x": -1088,
+		"y": -1024,
 		"root": false
 	},
 	"b2poee6cvz5lo67b": {
 		"definition": "arcane_tier_4_spell_1_modifier_2",
-		"x": -1280,
-		"y": -1184,
+		"x": -1024,
+		"y": -960,
 		"root": false
 	},
 	"vwzb6g8ks2rnfdb6": {
 		"definition": "arcane_tier_4_spell_1_root",
-		"x": -1280,
-		"y": -1248,
+		"x": -1056,
+		"y": -992,
 		"root": false
 	},
 	"wbduxvskm97807g6": {
 		"definition": "arcane_tier_4_spell_2_modifier_1",
-		"x": -1216,
-		"y": -1344,
+		"x": -1024,
+		"y": -1088,
 		"root": false
 	},
 	"4l7v1v5sf18f58fo": {
 		"definition": "arcane_tier_4_spell_2_modifier_2",
-		"x": -1152,
-		"y": -1280,
+		"x": -960,
+		"y": -1024,
 		"root": false
 	},
 	"rqnqy78exw8z216s": {
 		"definition": "arcane_tier_4_spell_2_root",
-		"x": -1216,
-		"y": -1280,
+		"x": -992,
+		"y": -1056,
 		"root": false
 	},
 	"g0qhp781g7ni01pv": {
@@ -1369,13 +1369,13 @@
 	},
 	"ww0xx5o83pbldx0s": {
 		"definition": "archer_tier_3_passive_1",
-		"x": -1120,
+		"x": -1664,
 		"y": -64,
 		"root": false
 	},
 	"dws4g25b3pzum5x1": {
 		"definition": "archer_tier_3_passive_2",
-		"x": -1120,
+		"x": -1664,
 		"y": 64,
 		"root": false
 	},
@@ -1411,38 +1411,38 @@
 	},
 	"3359yhehw56ul3sw": {
 		"definition": "archer_tier_3_spell_1_root",
-		"x": -1376,
+		"x": -864,
 		"y": -64,
 		"root": false
 	},
 	"2nq6x0qh6avnzhka": {
 		"definition": "archer_tier_3_spell_2_root",
-		"x": -1376,
+		"x": -864,
 		"y": 64,
 		"root": false
 	},
 	"tcom8xvzhy3k8d00": {
 		"definition": "archer_tier_3_spell_1_modifier_1",
-		"x": -1344,
-		"y": -128,
+		"x": -832,
+		"y": -96,
 		"root": false
 	},
 	"k2q24qbbxewudozr": {
 		"definition": "archer_tier_3_spell_1_modifier_2",
-		"x": -1408,
-		"y": -128,
+		"x": -896,
+		"y": -96,
 		"root": false
 	},
 	"yu3nfgjfy2otadhv": {
 		"definition": "archer_tier_3_spell_2_modifier_1",
-		"x": -1408,
-		"y": 128,
+		"x": -896,
+		"y": 96,
 		"root": false
 	},
 	"daq2t39uon7tizpf": {
 		"definition": "archer_tier_3_spell_2_modifier_2",
-		"x": -1344,
-		"y": 128,
+		"x": -832,
+		"y": 96,
 		"root": false
 	},
 	"g3148vdxv0yq4zh7": {
@@ -1495,37 +1495,37 @@
 	},
 	"z7jgx6n64px4zj2n": {
 		"definition": "archer_tier_4_spell_1_modifier_1",
-		"x": -1664,
-		"y": -128,
+		"x": -1344,
+		"y": -96,
 		"root": false
 	},
 	"468sqz4h8r4g6pie": {
 		"definition": "archer_tier_4_spell_1_modifier_2",
-		"x": -1728,
+		"x": -1408,
 		"y": -96,
 		"root": false
 	},
 	"qv419m6p8czzvy47": {
 		"definition": "archer_tier_4_spell_1_root",
-		"x": -1664,
+		"x": -1376,
 		"y": -64,
 		"root": false
 	},
 	"uhvo6v1mflnmmqa9": {
 		"definition": "archer_tier_4_spell_2_modifier_1",
-		"x": -1728,
-		"y": 64,
+		"x": -1408,
+		"y": 96,
 		"root": false
 	},
 	"8i8d05l1y30n91dq": {
 		"definition": "archer_tier_4_spell_2_modifier_2",
-		"x": -1664,
-		"y": 128,
+		"x": -1344,
+		"y": 96,
 		"root": false
 	},
 	"dan4aiqqqk1cknju": {
 		"definition": "archer_tier_4_spell_2_root",
-		"x": -1664,
+		"x": -1376,
 		"y": 64,
 		"root": false
 	},
@@ -1574,13 +1574,13 @@
 	"rffao0fqvon9nf43": {
 		"definition": "fire_tier_2_spell_1_root",
 		"x": -64,
-		"y": -864,
+		"y": -352,
 		"root": false
 	},
 	"gwbn6jt90w93kwwd": {
 		"definition": "fire_tier_2_spell_2_root",
 		"x": 64,
-		"y": -864,
+		"y": -352,
 		"root": false
 	},
 	"pvqrbyxm4a0038dz": {
@@ -1634,13 +1634,13 @@
 	"xe1vd4f43xbnsg9c": {
 		"definition": "fire_tier_3_passive_2",
 		"x": 64,
-		"y": -1120,
+		"y": -1664,
 		"root": false
 	},
 	"ni8rf0xydq8jdigr": {
 		"definition": "fire_tier_3_passive_1",
 		"x": -64,
-		"y": -1120,
+		"y": -1664,
 		"root": false
 	},
 	"6om0p5ufxckhb3d8": {
@@ -1705,26 +1705,26 @@
 	},
 	"gadqnp4jz35srqr6": {
 		"definition": "fire_tier_2_spell_1_modifier_1",
-		"x": -128,
-		"y": -832,
+		"x": -96,
+		"y": -320,
 		"root": false
 	},
 	"8brils63ug6ud8h8": {
 		"definition": "fire_tier_2_spell_1_modifier_2",
-		"x": -128,
-		"y": -896,
+		"x": -96,
+		"y": -384,
 		"root": false
 	},
 	"9n4sa7uf0t04l2gw": {
 		"definition": "fire_tier_2_spell_2_modifier_1",
-		"x": 128,
-		"y": -896,
+		"x": 96,
+		"y": -384,
 		"root": false
 	},
 	"wmg7pnse4wwvolcs": {
 		"definition": "fire_tier_2_spell_2_modifier_2",
-		"x": 128,
-		"y": -832,
+		"x": 96,
+		"y": -320,
 		"root": false
 	},
 	"dzmq3k501jsbm94b": {
@@ -1760,73 +1760,73 @@
 	"a0bnvpqr3aceedro": {
 		"definition": "fire_tier_4_spell_1_root",
 		"x": -64,
-		"y": -1664,
+		"y": -1376,
 		"root": false
 	},
 	"35y9mnk59ibrvfx8": {
 		"definition": "fire_tier_4_spell_2_root",
 		"x": 64,
-		"y": -1664,
+		"y": -1376,
 		"root": false
 	},
 	"dqjosxv3sct910lv": {
 		"definition": "fire_tier_3_spell_1_root",
 		"x": -64,
-		"y": -1376,
+		"y": -864,
 		"root": false
 	},
 	"xc9u8wox1hccm2nl": {
 		"definition": "fire_tier_3_spell_2_root",
 		"x": 64,
-		"y": -1376,
+		"y": -864,
 		"root": false
 	},
 	"ntoto7y1jlffvtlq": {
 		"definition": "fire_tier_3_spell_1_modifier_1",
-		"x": -128,
-		"y": -1408,
+		"x": -96,
+		"y": -896,
 		"root": false
 	},
 	"97n6ybx2co3o1y3m": {
 		"definition": "fire_tier_3_spell_1_modifier_2",
-		"x": -128,
-		"y": -1344,
+		"x": -96,
+		"y": -832,
 		"root": false
 	},
 	"7wiqcq6xvxxtn4x0": {
 		"definition": "fire_tier_3_spell_2_modifier_1",
-		"x": 128,
-		"y": -1408,
+		"x": 96,
+		"y": -896,
 		"root": false
 	},
 	"eomzpickksaf5ahy": {
 		"definition": "fire_tier_3_spell_2_modifier_2",
-		"x": 128,
-		"y": -1344,
+		"x": 96,
+		"y": -832,
 		"root": false
 	},
 	"ixqq0lh308t873sy": {
 		"definition": "fire_tier_4_spell_1_modifier_1",
-		"x": -64,
-		"y": -1728,
+		"x": -96,
+		"y": -1408,
 		"root": false
 	},
 	"z6gv5lllndaddpz7": {
 		"definition": "fire_tier_4_spell_1_modifier_2",
-		"x": -128,
-		"y": -1664,
+		"x": -96,
+		"y": -1344,
 		"root": false
 	},
 	"zg4bpz574mas40f5": {
 		"definition": "fire_tier_4_spell_2_modifier_1",
-		"x": 64,
-		"y": -1728,
+		"x": 96,
+		"y": -1408,
 		"root": false
 	},
 	"ymddhrba0dhaat5r": {
 		"definition": "fire_tier_4_spell_2_modifier_2",
-		"x": 128,
-		"y": -1664,
+		"x": 96,
+		"y": -1344,
 		"root": false
 	},
 	"qjk7a0uwtcf5jnqt": {
@@ -1873,14 +1873,14 @@
 	},
 	"65qt4tjp8rjofps0": {
 		"definition": "frost_tier_2_spell_1_root",
-		"x": 608,
-		"y": -672,
+		"x": 224,
+		"y": -288,
 		"root": false
 	},
 	"2xefoyovma0g93p3": {
 		"definition": "frost_tier_2_spell_2_root",
-		"x": 672,
-		"y": -608,
+		"x": 288,
+		"y": -224,
 		"root": false
 	},
 	"du2783e1a6zh9li6": {
@@ -1933,14 +1933,14 @@
 	},
 	"9tfl7mkid44m6j82": {
 		"definition": "frost_tier_3_passive_1",
-		"x": 800,
-		"y": -864,
+		"x": 1216,
+		"y": -1280,
 		"root": false
 	},
 	"pb5cjshlds918pwl": {
 		"definition": "frost_tier_3_passive_2",
-		"x": 864,
-		"y": -800,
+		"x": 1280,
+		"y": -1216,
 		"root": false
 	},
 	"3f0ew3njq6i5c66v": {
@@ -2005,14 +2005,14 @@
 	},
 	"6tl0cif35z3v8jd6": {
 		"definition": "frost_tier_3_spell_2_root",
-		"x": 1056,
-		"y": -992,
+		"x": 672,
+		"y": -608,
 		"root": false
 	},
 	"bltfe2pp66ssn1y2": {
 		"definition": "frost_tier_3_spell_1_root",
-		"x": 992,
-		"y": -1056,
+		"x": 608,
+		"y": -672,
 		"root": false
 	},
 	"ionylxpol36hpws2": {
@@ -2053,14 +2053,14 @@
 	},
 	"yfxjsn2y9ybhawv2": {
 		"definition": "frost_tier_4_spell_1_root",
-		"x": 1216,
-		"y": -1280,
+		"x": 992,
+		"y": -1056,
 		"root": false
 	},
 	"k5q21zqeo0kdgynk": {
 		"definition": "frost_tier_4_spell_2_root",
-		"x": 1280,
-		"y": -1216,
+		"x": 1056,
+		"y": -992,
 		"root": false
 	},
 	"0pfevtumek9nd0ed": {
@@ -2113,14 +2113,14 @@
 	},
 	"v9v2yd9oshathoas": {
 		"definition": "paladin_tier_2_spell_2_root",
-		"x": 672,
-		"y": 608,
+		"x": 288,
+		"y": 224,
 		"root": false
 	},
 	"k2ibcqijg5r3l3ra": {
 		"definition": "paladin_tier_2_spell_1_root",
-		"x": 608,
-		"y": 672,
+		"x": 224,
+		"y": 288,
 		"root": false
 	},
 	"6zt6bsp0px5y3ihu": {
@@ -2173,14 +2173,14 @@
 	},
 	"g4jrr3ncq1kvi9dj": {
 		"definition": "paladin_tier_3_passive_1",
-		"x": 864,
-		"y": 800,
+		"x": 1280,
+		"y": 1216,
 		"root": false
 	},
 	"10m4j9vm93cw1p8l": {
 		"definition": "paladin_tier_3_passive_2",
-		"x": 800,
-		"y": 864,
+		"x": 1216,
+		"y": 1280,
 		"root": false
 	},
 	"06pisesexua9zfmt": {
@@ -2221,14 +2221,14 @@
 	},
 	"rcre1021m352voev": {
 		"definition": "paladin_tier_3_spell_2_root",
-		"x": 1056,
-		"y": 992,
+		"x": 672,
+		"y": 608,
 		"root": false
 	},
 	"cyqtl1cy5tuhy8go": {
 		"definition": "paladin_tier_3_spell_1_root",
-		"x": 992,
-		"y": 1056,
+		"x": 608,
+		"y": 672,
 		"root": false
 	},
 	"2sv6wh1o66w08cby": {
@@ -2281,14 +2281,14 @@
 	},
 	"zb8vxfvzfx1zsvyt": {
 		"definition": "paladin_tier_4_spell_2_root",
-		"x": 1216,
-		"y": 1280,
+		"x": 992,
+		"y": 1056,
 		"root": false
 	},
 	"85g29od9q03y9as0": {
 		"definition": "paladin_tier_4_spell_1_root",
-		"x": 1280,
-		"y": 1216,
+		"x": 1056,
+		"y": 992,
 		"root": false
 	},
 	"cr65ibe4lov4zanw": {
@@ -2329,13 +2329,13 @@
 	},
 	"nmyneh5mathwshtl": {
 		"definition": "priest_tier_2_spell_2_root",
-		"x": 864,
+		"x": 352,
 		"y": -64,
 		"root": false
 	},
 	"ww8y5j9l5a18s0xh": {
 		"definition": "priest_tier_2_spell_1_root",
-		"x": 864,
+		"x": 352,
 		"y": 64,
 		"root": false
 	},
@@ -2401,13 +2401,13 @@
 	},
 	"z9xufb9ndkw2dcsn": {
 		"definition": "priest_tier_3_passive_1",
-		"x": 1120,
+		"x": 1696,
 		"y": -64,
 		"root": false
 	},
 	"ylh9szx31vxrawol": {
 		"definition": "priest_tier_3_passive_2",
-		"x": 1120,
+		"x": 1696,
 		"y": 64,
 		"root": false
 	},
@@ -2461,13 +2461,13 @@
 	},
 	"svrjg8ixv2r605vr": {
 		"definition": "priest_tier_3_spell_1_root",
-		"x": 1376,
+		"x": 864,
 		"y": 64,
 		"root": false
 	},
 	"2y76r0lh3wjyj3cn": {
 		"definition": "priest_tier_3_spell_2_root",
-		"x": 1376,
+		"x": 864,
 		"y": -64,
 		"root": false
 	},
@@ -2509,13 +2509,13 @@
 	},
 	"zzdky0uhqu26nu86": {
 		"definition": "priest_tier_4_spell_1_root",
-		"x": 1696,
+		"x": 1376,
 		"y": -64,
 		"root": false
 	},
 	"8rijy4jma6jta8ah": {
 		"definition": "priest_tier_4_spell_2_root",
-		"x": 1696,
+		"x": 1376,
 		"y": 64,
 		"root": false
 	},
@@ -2527,14 +2527,14 @@
 	},
 	"rwndnus4yu5hxlmb": {
 		"definition": "fortune+0.1",
-		"x": -608,
-		"y": 576,
+		"x": -576,
+		"y": 608,
 		"root": false
 	},
 	"9wcapv2psqceky5f": {
 		"definition": "luck+0.25",
-		"x": -576,
-		"y": 608,
+		"x": -608,
+		"y": 576,
 		"root": false
 	},
 	"thfu6r0coz5g9bo1": {
@@ -2557,26 +2557,26 @@
 	},
 	"sc0nt11o3xlvxr0s": {
 		"definition": "rogue_tier_2_spell_2_root",
-		"x": -608,
-		"y": 672,
+		"x": -224,
+		"y": 288,
 		"root": false
 	},
 	"6y2g21pwqsxfrxuw": {
 		"definition": "rogue_tier_2_spell_1_root",
-		"x": -672,
-		"y": 608,
+		"x": -288,
+		"y": 224,
 		"root": false
 	},
 	"pnkc3jgj8iw9dvo2": {
 		"definition": "luck+0.25",
-		"x": -704,
-		"y": 672,
+		"x": -672,
+		"y": 704,
 		"root": false
 	},
 	"9kxriz0cucdgqyv1": {
 		"definition": "fortune+0.1",
-		"x": -672,
-		"y": 704,
+		"x": -704,
+		"y": 672,
 		"root": false
 	},
 	"ubqziou9mkutt65v": {
@@ -2587,14 +2587,14 @@
 	},
 	"q0h5xypc7mmqtxtn": {
 		"definition": "fortune+0.1",
-		"x": -800,
-		"y": 768,
+		"x": -768,
+		"y": 800,
 		"root": false
 	},
 	"dhgkhoduupdztrq6": {
 		"definition": "luck+0.25",
-		"x": -768,
-		"y": 800,
+		"x": -800,
+		"y": 768,
 		"root": false
 	},
 	"6pgjw4bnkqx7iwbe": {
@@ -2617,26 +2617,26 @@
 	},
 	"dm7onaboet7servj": {
 		"definition": "rogue_tier_3_passive_1",
-		"x": -800,
-		"y": 864,
+		"x": -1216,
+		"y": 1280,
 		"root": false
 	},
 	"tuqdkql8kj23ix3d": {
 		"definition": "rogue_tier_3_passive_2",
-		"x": -864,
-		"y": 800,
+		"x": -1280,
+		"y": 1216,
 		"root": false
 	},
 	"uu0a9f85oqfar8k0": {
 		"definition": "luck+0.25",
-		"x": -896,
-		"y": 864,
+		"x": -864,
+		"y": 896,
 		"root": false
 	},
 	"ydxql3wyszymhfu1": {
 		"definition": "fortune+0.1",
-		"x": -864,
-		"y": 896,
+		"x": -896,
+		"y": 864,
 		"root": false
 	},
 	"wyus3ytz0xsa3o3p": {
@@ -2647,14 +2647,14 @@
 	},
 	"j4mewx6ov0h1cq3t": {
 		"definition": "fortune+0.1",
-		"x": -992,
-		"y": 960,
+		"x": -960,
+		"y": 992,
 		"root": false
 	},
 	"8qosraa6nnk6lo65": {
 		"definition": "luck+0.25",
-		"x": -960,
-		"y": 992,
+		"x": -992,
+		"y": 960,
 		"root": false
 	},
 	"3azldi9az5pqkaiy": {
@@ -2677,26 +2677,26 @@
 	},
 	"whwjeqzr1s6ju1he": {
 		"definition": "rogue_tier_3_spell_2_root",
-		"x": -992,
-		"y": 1056,
+		"x": -608,
+		"y": 672,
 		"root": false
 	},
 	"4gsrdlpu83hg09hr": {
 		"definition": "rogue_tier_3_spell_1_root",
-		"x": -1056,
-		"y": 992,
+		"x": -672,
+		"y": 608,
 		"root": false
 	},
 	"bjezmjx3c9swny4o": {
 		"definition": "luck+0.25",
-		"x": -1088,
-		"y": 1056,
+		"x": -1056,
+		"y": 1088,
 		"root": false
 	},
 	"ovw6gp8q7v05rpfp": {
 		"definition": "fortune+0.1",
-		"x": -1056,
-		"y": 1088,
+		"x": -1088,
+		"y": 1056,
 		"root": false
 	},
 	"h4m822eh133tlnds": {
@@ -2707,14 +2707,14 @@
 	},
 	"fyo0angh3q9mycbm": {
 		"definition": "fortune+0.1",
-		"x": -1184,
-		"y": 1152,
+		"x": -1152,
+		"y": 1184,
 		"root": false
 	},
 	"hrko43lwc3ofufoe": {
 		"definition": "luck+0.25",
-		"x": -1152,
-		"y": 1184,
+		"x": -1184,
+		"y": 1152,
 		"root": false
 	},
 	"v9pym07p7cske1g0": {
@@ -2737,14 +2737,14 @@
 	},
 	"yn65yunnj99fbzyk": {
 		"definition": "rogue_tier_4_spell_2_root",
-		"x": -1216,
-		"y": 1280,
+		"x": -992,
+		"y": 1056,
 		"root": false
 	},
 	"krpqam0sjkya9zlo": {
 		"definition": "rogue_tier_4_spell_1_root",
-		"x": -1280,
-		"y": 1216,
+		"x": -1056,
+		"y": 992,
 		"root": false
 	},
 	"4em9f75a1xtbe98g": {
@@ -2786,13 +2786,13 @@
 	"21sngftu2bs254y7": {
 		"definition": "warrior_tier_2_spell_2_root",
 		"x": 64,
-		"y": 864,
+		"y": 352,
 		"root": false
 	},
 	"4hfdegb69ptyce3v": {
 		"definition": "warrior_tier_2_spell_1_root",
 		"x": -64,
-		"y": 864,
+		"y": 352,
 		"root": false
 	},
 	"zat3wtm4fjns2n5h": {
@@ -2846,13 +2846,13 @@
 	"l4hs8zdplrebuupr": {
 		"definition": "warrior_tier_3_passive_1",
 		"x": -64,
-		"y": 1120,
+		"y": 1568,
 		"root": false
 	},
 	"zja0u6x16ibk6nwq": {
 		"definition": "warrior_tier_3_passive_2",
 		"x": 64,
-		"y": 1120,
+		"y": 1568,
 		"root": false
 	},
 	"f4e9911282zf4v9x": {
@@ -2906,13 +2906,13 @@
 	"smldl64ient91gw1": {
 		"definition": "warrior_tier_3_spell_2_root",
 		"x": 64,
-		"y": 1376,
+		"y": 864,
 		"root": false
 	},
 	"g87759zdju3wp6md": {
 		"definition": "warrior_tier_3_spell_1_root",
 		"x": -64,
-		"y": 1376,
+		"y": 864,
 		"root": false
 	},
 	"4vght867knnhwdha": {
@@ -2936,157 +2936,157 @@
 	"dhhyp75b1h3vv1d5": {
 		"definition": "warrior_tier_4_spell_1_root",
 		"x": -64,
-		"y": 1568,
+		"y": 1376,
 		"root": false
 	},
 	"x4pj4m5u23shw33u": {
 		"definition": "warrior_tier_4_spell_2_root",
 		"x": 64,
-		"y": 1568,
+		"y": 1376,
 		"root": false
 	},
 	"qbx13eus17xdtnuf": {
 		"definition": "frost_tier_2_spell_1_modifier_1",
-		"x": 544,
-		"y": -672,
+		"x": 192,
+		"y": -256,
 		"root": false
 	},
 	"ms8eoe02knuzsrag": {
 		"definition": "frost_tier_2_spell_1_modifier_2",
-		"x": 608,
-		"y": -736,
+		"x": 256,
+		"y": -320,
 		"root": false
 	},
 	"vsky8zntrmy2pwzl": {
 		"definition": "frost_tier_2_spell_2_modifier_1",
-		"x": 672,
-		"y": -544,
+		"x": 256,
+		"y": -192,
 		"root": false
 	},
 	"came9np5303hvbhb": {
 		"definition": "frost_tier_2_spell_2_modifier_2",
-		"x": 736,
-		"y": -608,
+		"x": 320,
+		"y": -256,
 		"root": false
 	},
 	"qiyx9mxdag6i1blu": {
 		"definition": "frost_tier_3_spell_1_modifier_1",
-		"x": 928,
-		"y": -1056,
+		"x": 576,
+		"y": -640,
 		"root": false
 	},
 	"ooabo23tsmicja4f": {
 		"definition": "frost_tier_3_spell_1_modifier_2",
-		"x": 992,
-		"y": -1120,
+		"x": 640,
+		"y": -704,
 		"root": false
 	},
 	"xpqew7mtga6b9nnc": {
 		"definition": "frost_tier_3_spell_2_modifier_1",
-		"x": 1056,
-		"y": -928,
+		"x": 640,
+		"y": -576,
 		"root": false
 	},
 	"1ncpv7tgylhgjudy": {
 		"definition": "frost_tier_3_spell_2_modifier_2",
-		"x": 1120,
-		"y": -992,
+		"x": 704,
+		"y": -640,
 		"root": false
 	},
 	"dmwejave98jvhsgl": {
 		"definition": "frost_tier_4_spell_1_modifier_1",
-		"x": 1152,
-		"y": -1280,
+		"x": 960,
+		"y": -1024,
 		"root": false
 	},
 	"lc256nupzfr95nvg": {
 		"definition": "frost_tier_4_spell_1_modifier_2",
-		"x": 1216,
-		"y": -1344,
+		"x": 1024,
+		"y": -1088,
 		"root": false
 	},
 	"itr66ej8mkiuxgc9": {
 		"definition": "frost_tier_4_spell_2_modifier_1",
-		"x": 1344,
-		"y": -1216,
+		"x": 1088,
+		"y": -1024,
 		"root": false
 	},
 	"46cmupk3xjj3a7vo": {
 		"definition": "frost_tier_4_spell_2_modifier_2",
-		"x": 1280,
-		"y": -1152,
+		"x": 1024,
+		"y": -960,
 		"root": false
 	},
 	"lgjbksxvk3kwlfh5": {
 		"definition": "priest_tier_2_spell_1_modifier_1",
-		"x": 832,
-		"y": 128,
+		"x": 320,
+		"y": 96,
 		"root": false
 	},
 	"5jlo0q9u7x135xs3": {
 		"definition": "priest_tier_2_spell_1_modifier_2",
-		"x": 896,
-		"y": 128,
+		"x": 384,
+		"y": 96,
 		"root": false
 	},
 	"ug7xuf3whi9k3888": {
 		"definition": "priest_tier_2_spell_2_modifier_1",
-		"x": 832,
-		"y": -128,
+		"x": 320,
+		"y": -96,
 		"root": false
 	},
 	"b1xbvkv6bvqlg7xa": {
 		"definition": "priest_tier_2_spell_2_modifier_2",
-		"x": 896,
-		"y": -128,
+		"x": 384,
+		"y": -96,
 		"root": false
 	},
 	"lnfhdeu3vxh9ta3h": {
 		"definition": "priest_tier_3_spell_1_modifier_1",
-		"x": 1344,
-		"y": 128,
+		"x": 832,
+		"y": 96,
 		"root": false
 	},
 	"m9stbjl1ucoauk8s": {
 		"definition": "priest_tier_3_spell_1_modifier_2",
-		"x": 1408,
-		"y": 128,
+		"x": 896,
+		"y": 96,
 		"root": false
 	},
 	"y58vbtdjndnu2olc": {
 		"definition": "priest_tier_3_spell_2_modifier_1",
-		"x": 1344,
-		"y": -128,
+		"x": 832,
+		"y": -96,
 		"root": false
 	},
 	"fk7av4vyzpmc1nak": {
 		"definition": "priest_tier_3_spell_2_modifier_2",
-		"x": 1408,
-		"y": -128,
+		"x": 896,
+		"y": -96,
 		"root": false
 	},
 	"xbn5xzeauvg88co5": {
 		"definition": "priest_tier_4_spell_1_modifier_1",
-		"x": 1696,
-		"y": -128,
+		"x": 1344,
+		"y": -96,
 		"root": false
 	},
 	"2f05nqkv53l9oxeo": {
 		"definition": "priest_tier_4_spell_1_modifier_2",
-		"x": 1760,
-		"y": -64,
+		"x": 1408,
+		"y": -96,
 		"root": false
 	},
 	"47w4er8z4g2w28lk": {
 		"definition": "priest_tier_4_spell_2_modifier_1",
-		"x": 1696,
-		"y": 128,
+		"x": 1344,
+		"y": 96,
 		"root": false
 	},
 	"xzyk6s8crhfbysmg": {
 		"definition": "priest_tier_4_spell_2_modifier_2",
-		"x": 1760,
-		"y": 64,
+		"x": 1408,
+		"y": 96,
 		"root": false
 	},
 	"lapj1ef16gxc61ph": {
@@ -3097,218 +3097,218 @@
 	},
 	"4t7pd5cmpha6a2mf": {
 		"definition": "paladin_tier_2_spell_1_modifier_1",
-		"x": 544,
-		"y": 672,
+		"x": 192,
+		"y": 256,
 		"root": false
 	},
 	"67itcugnax7k67b2": {
 		"definition": "paladin_tier_2_spell_1_modifier_2",
-		"x": 608,
-		"y": 736,
+		"x": 256,
+		"y": 320,
 		"root": false
 	},
 	"kgo3du4tqyy6lgwo": {
 		"definition": "paladin_tier_2_spell_2_modifier_1",
-		"x": 672,
-		"y": 544,
+		"x": 256,
+		"y": 192,
 		"root": false
 	},
 	"nufguvl3vfu402qb": {
 		"definition": "paladin_tier_2_spell_2_modifier_2",
-		"x": 736,
-		"y": 608,
+		"x": 320,
+		"y": 256,
 		"root": false
 	},
 	"6rydn192eurfsp0i": {
 		"definition": "paladin_tier_3_spell_1_modifier_1",
-		"x": 928,
-		"y": 1056,
+		"x": 576,
+		"y": 640,
 		"root": false
 	},
 	"siajsmxhio2n3yo6": {
 		"definition": "paladin_tier_3_spell_1_modifier_2",
-		"x": 992,
-		"y": 1120,
+		"x": 640,
+		"y": 704,
 		"root": false
 	},
 	"sop2xt7jbuohhenn": {
 		"definition": "paladin_tier_3_spell_2_modifier_1",
-		"x": 1056,
-		"y": 928,
+		"x": 640,
+		"y": 576,
 		"root": false
 	},
 	"t98bkashm9py6xnp": {
 		"definition": "paladin_tier_3_spell_2_modifier_2",
-		"x": 1120,
-		"y": 992,
+		"x": 704,
+		"y": 640,
 		"root": false
 	},
 	"xr4d0wkhqz6iy0he": {
 		"definition": "paladin_tier_4_spell_1_modifier_1",
-		"x": 1280,
-		"y": 1152,
+		"x": 1024,
+		"y": 960,
 		"root": false
 	},
 	"4x0l5ohvtjiszi6s": {
 		"definition": "paladin_tier_4_spell_1_modifier_2",
-		"x": 1344,
-		"y": 1216,
+		"x": 1088,
+		"y": 1024,
 		"root": false
 	},
 	"9e05j17sesfx0ueb": {
 		"definition": "paladin_tier_4_spell_2_modifier_1",
-		"x": 1216,
-		"y": 1344,
+		"x": 1024,
+		"y": 1088,
 		"root": false
 	},
 	"6p13yxuxj0xx52rp": {
 		"definition": "paladin_tier_4_spell_2_modifier_2",
-		"x": 1152,
-		"y": 1280,
+		"x": 960,
+		"y": 1024,
 		"root": false
 	},
 	"6d9xc4mf3ytgxcye": {
 		"definition": "warrior_tier_2_spell_1_modifier_1",
-		"x": -128,
-		"y": 832,
+		"x": -96,
+		"y": 320,
 		"root": false
 	},
 	"x29cypip2qjgjcvi": {
 		"definition": "warrior_tier_2_spell_1_modifier_2",
-		"x": -128,
-		"y": 896,
+		"x": -96,
+		"y": 384,
 		"root": false
 	},
 	"vxtvxe0zfx5jv2l3": {
 		"definition": "warrior_tier_2_spell_2_modifier_1",
-		"x": 128,
-		"y": 832,
+		"x": 96,
+		"y": 320,
 		"root": false
 	},
 	"dg1zvnpk5ps76yv6": {
 		"definition": "warrior_tier_2_spell_2_modifier_2",
-		"x": 128,
-		"y": 896,
+		"x": 96,
+		"y": 384,
 		"root": false
 	},
 	"zg1ivip7fbx48xdd": {
 		"definition": "warrior_tier_3_spell_1_modifier_1",
-		"x": -128,
-		"y": 1344,
+		"x": -96,
+		"y": 832,
 		"root": false
 	},
 	"sstt7p55uu0x6rc8": {
 		"definition": "warrior_tier_3_spell_1_modifier_2",
-		"x": -128,
-		"y": 1408,
+		"x": -96,
+		"y": 896,
 		"root": false
 	},
 	"utwbrqvg7l0hpphj": {
 		"definition": "warrior_tier_3_spell_2_modifier_1",
-		"x": 128,
-		"y": 1344,
+		"x": 96,
+		"y": 832,
 		"root": false
 	},
 	"izq1gog5jdta58pt": {
 		"definition": "warrior_tier_3_spell_2_modifier_2",
-		"x": 128,
-		"y": 1408,
+		"x": 96,
+		"y": 896,
 		"root": false
 	},
 	"vxqzphtyeo4hok6v": {
 		"definition": "warrior_tier_4_spell_1_modifier_1",
-		"x": -128,
-		"y": 1568,
+		"x": -96,
+		"y": 1344,
 		"root": false
 	},
 	"yd0wevci8hobhtaw": {
 		"definition": "warrior_tier_4_spell_1_modifier_2",
-		"x": -64,
-		"y": 1632,
+		"x": -96,
+		"y": 1408,
 		"root": false
 	},
 	"j81azlr7wiu10d0h": {
 		"definition": "warrior_tier_4_spell_2_modifier_1",
-		"x": 64,
-		"y": 1632,
+		"x": 96,
+		"y": 1408,
 		"root": false
 	},
 	"lzsuo0y0ws55px1v": {
 		"definition": "warrior_tier_4_spell_2_modifier_2",
-		"x": 128,
-		"y": 1568,
+		"x": 96,
+		"y": 1344,
 		"root": false
 	},
 	"j2igua9jly9ik9to": {
 		"definition": "rogue_tier_2_spell_1_modifier_1",
-		"x": -672,
-		"y": 544,
+		"x": -256,
+		"y": 192,
 		"root": false
 	},
 	"h4e4ci6e17pjfcw9": {
 		"definition": "rogue_tier_2_spell_1_modifier_2",
-		"x": -736,
-		"y": 608,
+		"x": -320,
+		"y": 256,
 		"root": false
 	},
 	"k5gc9g46czzkngku": {
 		"definition": "rogue_tier_2_spell_2_modifier_1",
-		"x": -544,
-		"y": 672,
+		"x": -192,
+		"y": 256,
 		"root": false
 	},
 	"zx38giefai1j5bbp": {
 		"definition": "rogue_tier_2_spell_2_modifier_2",
-		"x": -608,
-		"y": 736,
+		"x": -256,
+		"y": 320,
 		"root": false
 	},
 	"zxpus4xmyia9rsa9": {
 		"definition": "rogue_tier_3_spell_1_modifier_1",
-		"x": -1056,
-		"y": 928,
+		"x": -640,
+		"y": 576,
 		"root": false
 	},
 	"gggsfn643k8eu71t": {
 		"definition": "rogue_tier_3_spell_1_modifier_2",
-		"x": -1120,
-		"y": 992,
+		"x": -704,
+		"y": 640,
 		"root": false
 	},
 	"rkdziftrtoqn2eqz": {
 		"definition": "rogue_tier_3_spell_2_modifier_1",
-		"x": -928,
-		"y": 1056,
+		"x": -576,
+		"y": 640,
 		"root": false
 	},
 	"dkcw000z66hvsqn4": {
 		"definition": "rogue_tier_3_spell_2_modifier_2",
-		"x": -992,
-		"y": 1120,
+		"x": -640,
+		"y": 704,
 		"root": false
 	},
 	"k7ct4mpy01ir1a4n": {
 		"definition": "rogue_tier_4_spell_1_modifier_1",
-		"x": -1344,
-		"y": 1216,
+		"x": -1088,
+		"y": 1024,
 		"root": false
 	},
 	"ylzipv9jbqyuxk9c": {
 		"definition": "rogue_tier_4_spell_1_modifier_2",
-		"x": -1280,
-		"y": 1152,
+		"x": -1024,
+		"y": 960,
 		"root": false
 	},
 	"3chjgdejifqudf8t": {
 		"definition": "rogue_tier_4_spell_2_modifier_1",
-		"x": -1216,
-		"y": 1344,
+		"x": -1024,
+		"y": 1088,
 		"root": false
 	},
 	"bvrli42olk6vwnbn": {
 		"definition": "rogue_tier_4_spell_2_modifier_2",
-		"x": -1152,
-		"y": 1280,
+		"x": -960,
+		"y": 1024,
 		"root": false
 	},
 	"9lqrj325d1dcgec7": {
@@ -3361,38 +3361,38 @@
 	},
 	"uua9tv2rgbez4ycm": {
 		"definition": "arcane_tier_3_spell_1_modifier_1",
-		"x": -1120,
-		"y": -992,
+		"x": -704,
+		"y": -640,
 		"root": false
 	},
 	"suexjum4ryyvv17w": {
 		"definition": "arcane_tier_3_spell_1_modifier_2",
-		"x": -1056,
-		"y": -928,
+		"x": -640,
+		"y": -576,
 		"root": false
 	},
 	"4domrvhi83dhwka9": {
 		"definition": "arcane_tier_3_spell_1_root",
-		"x": -1056,
-		"y": -992,
+		"x": -672,
+		"y": -608,
 		"root": false
 	},
 	"ykrahz4ozayqrifg": {
 		"definition": "arcane_tier_3_spell_2_modifier_1",
-		"x": -992,
-		"y": -1120,
+		"x": -640,
+		"y": -704,
 		"root": false
 	},
 	"s365zrb67bhntnev": {
 		"definition": "arcane_tier_3_spell_2_modifier_2",
-		"x": -928,
-		"y": -1056,
+		"x": -576,
+		"y": -640,
 		"root": false
 	},
 	"50bxoqj2g2459qes": {
 		"definition": "arcane_tier_3_spell_2_root",
-		"x": -992,
-		"y": -1056,
+		"x": -608,
+		"y": -672,
 		"root": false
 	},
 	"c882pdn1fhmtjmvw": {
@@ -3703,13 +3703,13 @@
 	},
 	"lgr1ic5arhgwni8t": {
 		"definition": "archer_tier_2_spell_1_root",
-		"x": -864,
+		"x": -352,
 		"y": -64,
 		"root": false
 	},
 	"qe9grhupojkl4mz7": {
 		"definition": "archer_tier_2_spell_2_root",
-		"x": -864,
+		"x": -352,
 		"y": 64,
 		"root": false
 	},
@@ -3745,26 +3745,26 @@
 	},
 	"ptbwyc61xdkky2qr": {
 		"definition": "archer_tier_2_spell_1_modifier_1",
-		"x": -896,
-		"y": -128,
+		"x": -384,
+		"y": -96,
 		"root": false
 	},
 	"qtqjn0op8u93zgpy": {
 		"definition": "archer_tier_2_spell_1_modifier_2",
-		"x": -832,
-		"y": -128,
+		"x": -320,
+		"y": -96,
 		"root": false
 	},
 	"pvp42ycx9gextcir": {
 		"definition": "archer_tier_2_spell_2_modifier_1",
-		"x": -896,
-		"y": 128,
+		"x": -384,
+		"y": 96,
 		"root": false
 	},
 	"17c31lxdzjykxud9": {
 		"definition": "archer_tier_2_spell_2_modifier_2",
-		"x": -832,
-		"y": 128,
+		"x": -320,
+		"y": 96,
 		"root": false
 	}
 }
