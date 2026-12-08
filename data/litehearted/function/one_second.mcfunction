@@ -1,3 +1,6 @@
+#Check if the player wants legacy worldsize
+execute if score @a[limit=1] lh_legacy_size matches 1.. run function litehearted:legacy_size
+
 #Create nope to spam scoreboard
 scoreboard objectives add nopetospam dummy nopetospam
 
