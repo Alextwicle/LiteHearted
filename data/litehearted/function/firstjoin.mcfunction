@@ -2,6 +2,9 @@
 scoreboard objectives add lh_legacy_size trigger
 scoreboard players enable @a lh_legacy_size
 
+#Legacy size lock
+scoreboard objectives add lh_legacy_size_lock dummy
+
 #Schedules Sending The Discord Link For 10s From Now To Avoid Other Join Messages Going Above It
 schedule function litehearted:send_discord 10s replace
 

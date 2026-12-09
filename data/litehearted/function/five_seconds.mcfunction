@@ -1,3 +1,6 @@
+#Check if the player wants legacy worldsize
+execute if score @a[limit=1] lh_legacy_size matches 1.. run execute unless score lh_rule lh_legacy_size_lock matches 1.. run function litehearted:legacy_size
+
 #Create skyspawn protection scoreboard
 scoreboard objectives add skyspawn_prot deathCount skyspawn_prot
 
