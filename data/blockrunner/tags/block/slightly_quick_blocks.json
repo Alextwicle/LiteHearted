@@ -327,6 +327,8 @@
     "mcwpaths:deepslate_crystal_floor_path",
     "mcwpaths:mud_brick_crystal_floor_path",
     "mcwpaths:blackstone_crystal_floor_path",
-    "mcwpaths:dark_prismarine_crystal_floor_path"
+    "mcwpaths:dark_prismarine_crystal_floor_path",
+    "deeper_delvings:infested_mossy_deepslate_bricks",
+    "deeper_delvings:mossy_deepslate_bricks"
   ]
 }
