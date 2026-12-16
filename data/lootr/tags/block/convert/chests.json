@@ -1,0 +1,47 @@
+{
+  "values": [
+    {
+      "id": "deeper_delvings:golden_chest", 
+      "required": false
+    },
+    {
+      "id": "deeper_delvings:mossy_chest", 
+      "required": false
+    },
+    {
+      "id": "deeper_delvings:golden_chest", 
+      "required": false
+    },
+    {
+      "id": "deeper_delvings:deepslate_chest",
+      "required": false
+    },
+    {
+      "id": "deeper_delvings:mossy_deepslate_chest", 
+      "required": false
+    },
+    {
+      "id": "deeper_delvings:golden_chest", 
+      "required": false
+    },
+    {
+      "id": "deeper_delvings:overgrown_chest", 
+      "required": false
+    },
+    {
+      "id": "deeper_delvings:crimson_chest", 
+      "required": false
+    },
+    {
+      "id": "deeper_delvings:warped_chest",
+      "required": false
+    },
+    {
+      "id": "deeper_delvings:purpur_reliquary", 
+      "required": false
+    },
+    {
+      "id": "deeper_delvings:nether_brick_coffer", 
+      "required": false}
+  ]
+}

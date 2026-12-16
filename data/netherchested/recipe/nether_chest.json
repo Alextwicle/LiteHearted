@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "key": {
     "#": "minecraft:nether_bricks",
-    "+": "minecraft:chest",
+    "+": "deeper_delvings:crimson_chest",
     "@": "eternalnether:withered_bone"
   },
   "pattern": [

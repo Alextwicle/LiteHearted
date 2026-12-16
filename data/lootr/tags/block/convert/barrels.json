@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "deeper_delvings:basalt_crucible", 
+      "required": false
+    },
+    {
+      "id": "deeper_delvings:soul_urn",
+      "required": false
+    }
+  ]
+}
