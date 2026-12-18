@@ -200,7 +200,7 @@
 		}
 	},
 	"attack_speed+5%": {
-		"title": "+5% Attack Speed",
+		"title": "+0.5% Attack Speed",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -212,7 +212,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "attack_speed",
-					"value": 0.05,
+					"value": 0.005,
 					"operation": "multiply_total"
 				}
 			}
