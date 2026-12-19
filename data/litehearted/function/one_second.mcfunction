@@ -1,6 +1,11 @@
 #Create nope to spam scoreboard
 scoreboard objectives add nopetospam dummy nopetospam
 
+#Tile damage section
+
+#Woodcutter hurts
+execute as @e[type=!#stonecutter_damage:blacklist] at @s if block ~ ~-0.05 ~ nemos_woodcutter:woodcutter run damage @s 1 stonecutter_damage:stonecutter at ~ ~-0.05 ~
+
 #Boss titles section
 
 #The wither
@@ -14,9 +19,9 @@ execute at @e[type=minecraft:ender_dragon] if score @a[distance=..128,limit=1] n
 execute at @e[type=minecraft:ender_dragon] if score @a[distance=..128,limit=1] nopetospam matches 0 if entity @a[distance=..128] run scoreboard players set @a[distance=..128] nopetospam 1
 
 #Invoker
-execute at @e[type=illagerinvasion:invoker] if score @a[distance=..128,limit=1] nopetospam matches 0 run title @a[distance=..128] title {"text":"Invoker","color":"gray"}
-execute at @e[type=illagerinvasion:invoker] if score @a[distance=..128,limit=1] nopetospam matches 0 run title @a[distance=..128] subtitle {"text":"Creation’s Interloper","color":"gray"}
-execute at @e[type=illagerinvasion:invoker] if score @a[distance=..128,limit=1] nopetospam matches 0 if entity @a[distance=..128] run scoreboard players set @a[distance=..128] nopetospam 1
+execute at @e[type=illagerexp:invoker] if score @a[distance=..128,limit=1] nopetospam matches 0 run title @a[distance=..128] title {"text":"Invoker","color":"gray"}
+execute at @e[type=illagerexp:invoker] if score @a[distance=..128,limit=1] nopetospam matches 0 run title @a[distance=..128] subtitle {"text":"Creation’s Interloper","color":"gray"}
+execute at @e[type=illagerexp:invoker] if score @a[distance=..128,limit=1] nopetospam matches 0 if entity @a[distance=..128] run scoreboard players set @a[distance=..128] nopetospam 1
 
 #Elder Drowned
 execute at @e[tag=fishing_expansion.mob.boss.elder_drowned] if score @a[distance=..128,limit=1] nopetospam matches 0 run title @a[distance=..128] title {"text":"Elder Drowned","color":"blue"}
@@ -38,8 +43,13 @@ execute at @e[tag=in.hovering_inferno] if score @a[distance=..128,limit=1] nopet
 execute at @e[tag=in.hovering_inferno] if score @a[distance=..128,limit=1] nopetospam matches 0 run title @a[distance=..128] subtitle {"text":"Pinnacle of Flame","color":"gold"}
 execute at @e[tag=in.hovering_inferno] if score @a[distance=..128,limit=1] nopetospam matches 0 if entity @a[distance=..128] run scoreboard players set @a[distance=..128] nopetospam 1
 
+#The Recollection
+execute at @e[tag=litehearted.recollection] if score @a[distance=..128,limit=1] nopetospam matches 0 run title @a[distance=..128] title {"text":"The Recollection","color":"light_purple"}
+execute at @e[tag=litehearted.recollection] if score @a[distance=..128,limit=1] nopetospam matches 0 run title @a[distance=..128] subtitle {"text":"Journey Etched Upon The Stars","color":"light_purple"}
+execute at @e[tag=litehearted.recollection] if score @a[distance=..128,limit=1] nopetospam matches 0 if entity @a[distance=..128] run scoreboard players set @a[distance=..128] nopetospam 1
+
 #Remove nopetospam section
-execute at @a run execute unless entity @e[type=minecraft:wither,distance=..360] unless entity @e[type=minecraft:ender_dragon,distance=..360] unless entity @e[type=illagerinvasion:invoker,distance=..360] unless entity @e[tag=fishing_expansion.mob.boss.elder_drowned,distance=..360] unless entity @e[tag=stellarity.empress_of_light,distance=..360] unless entity @e[tag=stellarity.shulking.body,distance=..360] unless entity @e[tag=in.hovering_inferno,distance=..360] run scoreboard players set @a nopetospam 0
+execute at @a run execute unless entity @e[type=minecraft:wither,distance=..360] unless entity @e[type=minecraft:ender_dragon,distance=..360] unless entity @e[type=illagerexp:invoker,distance=..360] unless entity @e[tag=fishing_expansion.mob.boss.elder_drowned,distance=..360] unless entity @e[tag=stellarity.empress_of_light,distance=..360] unless entity @e[tag=stellarity.shulking.body,distance=..360] unless entity @e[tag=in.hovering_inferno,distance=..360] unless entity @e[tag=litehearted.recollection] run scoreboard players set @a nopetospam 0
 
 #Schedule a second run on the function
 schedule function litehearted:one_second 1s replace

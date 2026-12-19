@@ -30,9 +30,9 @@
   "ingredients": [
     {
       "items": [
-        "minecraft:emerald"
+        "takesapillage:ravager_horn"
       ],
-      "count": 16
+      "count": 1
     }
   ],
   "book_information": {

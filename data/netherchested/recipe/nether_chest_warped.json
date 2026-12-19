@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "minecraft:nether_bricks",
+    "+": "deeper_delvings:warped_chest",
+    "@": "eternalnether:withered_bone"
+  },
+  "pattern": [
+    "@#@",
+    "#+#",
+    "@#@"
+  ],
+  "result": {
+    "id": "netherchested:nether_chest"
+  }
+}

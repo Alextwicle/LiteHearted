@@ -1,0 +1,17 @@
+{
+  "type": "crafting_shaped",
+  "group": "redstone",
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SDS"
+  ],
+  "key": {
+    "S": "#minecraft:stone_crafting_materials",
+    "C": "friendsandfoes:barnacle_tooth",
+    "D": "minecraft:redstone"
+  },
+  "result": {
+    "id": "betterarcheology:evoker_trap"
+  }
+}

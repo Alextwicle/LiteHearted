@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "cookingtime": 100,
+  "experience": 0.3,
+  "ingredient": "friendsandfoes:crab_claw",
+  "result": {
+    "id": "ecologics:crab_meat"
+  }
+}
