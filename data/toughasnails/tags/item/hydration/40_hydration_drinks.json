@@ -16,7 +16,6 @@
     "brewery:drink_bottle",
     "ecologics:tropical_stew",
     "ecologics:coconut_slice",
-    "#c:foods/soup",
-    "ecologics:prickly_pear"
+    "#c:foods/soup"
   ]
 }
