@@ -13,8 +13,8 @@
               "lore": [
                 " ",
                 {
-                  "translate": "- Playtester Item -",
-                  "color": "#FF1111",
+                  "translate": "- Abandoned Item -",
+                  "color": "#DCDCDC",
                   "italic": false
                 },
                 "",
