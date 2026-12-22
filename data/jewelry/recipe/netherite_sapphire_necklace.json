@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#minecraft:netherite_tool_materials",
+  "base": "jewelry:sapphire_necklace",
+  "result": {
+    "id": "jewelry:netherite_sapphire_necklace"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

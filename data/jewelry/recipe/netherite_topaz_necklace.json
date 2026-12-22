@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#minecraft:netherite_tool_materials",
+  "base": "jewelry:topaz_necklace",
+  "result": {
+    "id": "jewelry:netherite_topaz_necklace"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

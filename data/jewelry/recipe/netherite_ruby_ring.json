@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#minecraft:netherite_tool_materials",
+  "base": "jewelry:ruby_ring",
+  "result": {
+    "id": "jewelry:netherite_ruby_ring"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}
