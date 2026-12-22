@@ -1,0 +1,3 @@
+execute at @e[tag=litehearted.recollection] run title @a[distance=..128] title {"text":"The Recollection","color":"light_purple"}
+execute at @e[tag=litehearted.recollection] run title @a[distance=..128] subtitle {"text":"Journey Etched Upon The Stars","color":"light_purple"}
+execute at @e[tag=litehearted.recollection] if entity @a[distance=..128] run scoreboard players set @a[distance=..128] nopetospam 1

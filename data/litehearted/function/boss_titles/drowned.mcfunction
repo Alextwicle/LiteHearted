@@ -1,0 +1,3 @@
+execute at @e[tag=fishing_expansion.mob.boss.elder_drowned] run title @a[distance=..128] title {"text":"Elder Drowned","color":"blue"}
+execute at @e[tag=fishing_expansion.mob.boss.elder_drowned] run title @a[distance=..128] subtitle {"text":"???","color":"blue"}
+execute at @e[tag=fishing_expansion.mob.boss.elder_drowned] if entity @a[distance=..128] run scoreboard players set @a[distance=..128] nopetospam 1
