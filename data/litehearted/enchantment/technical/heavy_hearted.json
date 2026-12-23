@@ -45,7 +45,8 @@
             "flags": {
               "is_on_ground": false
             }
-          }
+          },
+          "type": "minecraft:entity_properties"
         }
       },
       {
@@ -62,7 +63,8 @@
             "flags": {
               "is_on_ground": false
             }
-          }
+          },
+          "type": "minecraft:entity_properties"
         }
       }
     ]
