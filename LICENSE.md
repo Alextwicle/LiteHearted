@@ -29,3 +29,10 @@ Should you make a fork of the project, you are allowed to make your own custom l
 This Liscense ONLY applies for the custom code that makes LiteHearted itself work, it does NOT apply to the mods/datapacks/resource packs inside of LiteHearted, for those you must respect their licenses instead of LiteHearteds
 
 If you are unsure if you can do something, simply ask directly either in the issues tab or the discord
+
+# OUR (LiteHearteds) obligations
+- Should a mod in the pack be found malicious, we are to not only remove it and de-list all versions with it, but also provide a usable and easily accessible tutorial that any user could follow to revert its damages
+- Upon request from a mods/datapacks/shaderpacks/resourcepacks primary author/developer (with proof they are in fact that person which we just consider their discord/socials name lining up) we are required to remove their mod from the pack, in the next update we push to modrinth
+- Should a mod in the pack be found to be AI generated or to have stolen code... we are to remove it promptly in a hotfix pushed within 24 hours of our discovery of it
+- Should a dev/team wish one specific version of a mod/datapack/shaderpack/resourcepack not be on modrinth, we will comply and archive all versions of LiteHearted of which contain it
+- We are obligated to give full transparency on anything regarding the modpack upon request... yes that includes our future plans, yes you can force us to 'leak' future plans by simply asking 'are there any cool future plans'
