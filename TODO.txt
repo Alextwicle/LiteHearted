@@ -1,0 +1,4 @@
+Porting 'TO DO' list
+
+- Fix all loot tables from LiteHearted (every last one is broken... YAAAAY)
+- Fix (and re enable) everything in 'temporarily disabled'

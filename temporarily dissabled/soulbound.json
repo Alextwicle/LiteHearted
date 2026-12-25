@@ -10,8 +10,8 @@
 		"base": 25,
 		"per_level_above_first": 25
 	},
-	"slots": ["any"],
+	"slots": [ "any" ],
 	"supported_items": "#minecraft:enchantable/durability",
-	"exclusive_set": "#soulbound_enchantment:exclusive_set/soulbound",
+	//"exclusive_set": "#soulbound_enchantment:exclusive_set/soulbound",
 	"weight": 2
 }
