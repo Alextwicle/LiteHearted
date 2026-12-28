@@ -3,8 +3,8 @@ scoreboard objectives add nopetospam dummy nopetospam
 
 #Tile damage section
 
-#Woodcutter hurts
-execute as @e[type=!#stonecutter_damage:blacklist] at @s if block ~ ~-0.05 ~ nemos_woodcutter:woodcutter run damage @s 1 stonecutter_damage:stonecutter at ~ ~-0.05 ~
+#Woodcutter hurts - no longer needed, but more tiledamage is planned 'soon' so this is here and commented out for the sake of easy access to the code that makes blocks hurt
+#execute as @e[type=!#stonecutter_damage:blacklist] at @s if block ~ ~-0.05 ~ #nemos_woodcutter:woodcutter run damage @s 1 stonecutter_damage:stonecutter at ~ ~-0.05 ~
 
 #Boss titles section
 
