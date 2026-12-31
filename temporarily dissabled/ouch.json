@@ -1,0 +1,777 @@
+{
+  "damage": [
+    [
+      {
+        "type": "spell_power:arcane",
+        "text": "<light_purple>-${value}"
+      },
+      {
+        "type": "spell_power:fire",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "spell_power:frost",
+        "text": "<aqua>-${value}"
+      },
+      {
+        "type": "spell_power:generic",
+        "text": "<light_gray>-${value}"
+      },
+      {
+        "type": "spell_power:healing",
+        "text": "<green>-${value}"
+      },
+      {
+        "type": "spell_power:lightning",
+        "text": "<yellow>-${value}"
+      },
+      {
+        "type": "spell_power:soul",
+        "text": "<blue>-${value}"
+      },
+      {
+        "type": "brewery:alcohol_poisoning",
+        "text": "<dark_green>-${value}"
+      },
+      {
+        "type": "farmersdelight:stove_burn",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "incendium:sacrifice",
+        "text": "<light_gray>-${value}"
+      },
+      {
+        "type": "kohara:armor_piercing",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "kohara:armor_piercing_difficulty_scaling",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "kohara:armor_piercing_no_knockback",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "kohara:ignores_iframes",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "kohara:no_knockback",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "kohara:no_knockback_ignores_iframes",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "kohara:simulated_explosion",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "kohara:true_damage",
+        "text": "<gold>-${value}"
+      },
+      {
+        "type": "kohara:true_damage_difficulty_scaling",
+        "text": "<gold>-${value}"
+      },
+      {
+        "type": "kohara:true_damage_respects_resistance",
+        "text": "<gold>-${value}"
+      },
+      {
+        "type": "minecraft:arrow",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "minecraft:bad_respawn_point",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:cactus",
+        "text": "<dark_green>-${value}"
+      },
+      {
+        "type": "minecraft:campfire",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "minecraft:cramming",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:dragon_breath",
+        "text": "<purple>-${value}"
+      },
+      {
+        "type": "minecraft:drown",
+        "text": "<blue>-${value}"
+      },
+      {
+        "type": "minecraft:dry_out",
+        "text": "<blue>-${value}"
+      },
+      {
+        "type": "minecraft:ender_pearl",
+        "text": "<purple>-${value}"
+      },
+      {
+        "type": "minecraft:explosion",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:fall",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:falling_anvil",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:falling_block",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:falling_stalactite",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:fireball",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:fireworks",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:fly_into_wall",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:freeze",
+        "text": "<aqua>-${value}"
+      },
+      {
+        "type": "minecraft:generic",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "minecraft:generic_kill",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "minecraft:hot_floor",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "minecraft:in_fire",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "minecraft:in_wall",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:indirect_magic",
+        "text": "<purple>-${value}"
+      },
+      {
+        "type": "minecraft:lava",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:lightning_bolt",
+        "text": "<yellow>-${value}"
+      },
+      {
+        "type": "minecraft:mace_smash",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:magic",
+        "text": "<purple>-${value}"
+      },
+      {
+        "type": "minecraft:mob_attack",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "minecraft:mob_attack_no_aggro",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "minecraft:mob_projectile",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "minecraft:on_fire",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "minecraft:out_of_world",
+        "text": "<black>-${value}"
+      },
+      {
+        "type": "minecraft:outside_border",
+        "text": "<black>-${value}"
+      },
+      {
+        "type": "minecraft:player_attack",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "minecraft:player_explosion",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:sonic_boom",
+        "text": "<blue>-${value}"
+      },
+      {
+        "type": "minecraft:spear",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:spit",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "minecraft:stalagmite",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:starve",
+        "text": "<dark_green>-${value}"
+      },
+      {
+        "type": "minecraft:sting",
+        "text": "<dark_green>-${value}"
+      },
+      {
+        "type": "minecraft:sulfur_cube_hot",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "minecraft:sweet_berry_bush",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:thorns",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:thrown",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "minecraft:trident",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "minecraft:unattributed_fireball",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:wind_charge",
+        "text": "<aqua>-${value}"
+      },
+      {
+        "type": "minecraft:wither",
+        "text": "<black>-${value}"
+      },
+      {
+        "type": "minecraft:wither_skull",
+        "text": "<black>-${value}"
+      },
+      {
+        "type": "polyfactory:experience_splash",
+        "text": "<green>-${value}"
+      },
+      {
+        "type": "stellarity:bloom",
+        "text": "<pink>-${value}"
+      },
+      {
+        "type": "stellarity:carcanet",
+        "text": "<yellow>-${value}"
+      },
+      {
+        "type": "stellarity:dot/frostburn",
+        "text": "<aqua>-${value}"
+      },
+      {
+        "type": "stellarity:dot/holy_flames",
+        "text": "<yellow>-${value}"
+      },
+      {
+        "type": "stellarity:dot/prismatic_inferno",
+        "text": "<pink>-${value}"
+      },
+      {
+        "type": "stellarity:dragonblade",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "stellarity:echo",
+        "text": "<purple>-${value}"
+      },
+      {
+        "type": "stellarity:electric",
+        "text": "<yellow>-${value}"
+      },
+      {
+        "type": "stellarity:empress_of_light/dash",
+        "text": "<pink>-${value}"
+      },
+      {
+        "type": "stellarity:empress_of_light/projectile",
+        "text": "<pink>-${value}"
+      },
+      {
+        "type": "stellarity:example",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "stellarity:fluffy_slice",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "stellarity:kaleidoscope",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "stellarity:natures_wrath",
+        "text": "<dark_green>-${value}"
+      },
+      {
+        "type": "stellarity:prismember",
+        "text": "<pink>-${value}"
+      },
+      {
+        "type": "stellarity:shulking_spike",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "stonecutter_damage:stonecutter",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "takesapillage:archer_snipe",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "takesapillage:legioner_slay",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "takesapillage:skirmisher_hack",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "ubesdelight:kalan_burn",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "weaponsexpanded:degradation",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "weaponsexpanded:ritual",
+        "text": "<aqua>-${value}"
+      }
+    ]
+  ],
+  "healing": [
+    [
+      {
+        "text": "<green>+${value}"
+      }
+    ]
+  ],
+  "death": [
+    [
+      {
+        "type": "spell_power:arcane",
+        "text": "<light_purple>-${value}"
+      },
+      {
+        "type": "spell_power:fire",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "spell_power:frost",
+        "text": "<aqua>-${value}"
+      },
+      {
+        "type": "spell_power:generic",
+        "text": "<light_gray>-${value}"
+      },
+      {
+        "type": "spell_power:healing",
+        "text": "<green>-${value}"
+      },
+      {
+        "type": "spell_power:lightning",
+        "text": "<yellow>-${value}"
+      },
+      {
+        "type": "spell_power:soul",
+        "text": "<blue>-${value}"
+      },
+      {
+        "type": "brewery:alcohol_poisoning",
+        "text": "<dark_green>-${value}"
+      },
+      {
+        "type": "farmersdelight:stove_burn",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "incendium:sacrifice",
+        "text": "<light_gray>-${value}"
+      },
+      {
+        "type": "kohara:armor_piercing",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "kohara:armor_piercing_difficulty_scaling",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "kohara:armor_piercing_no_knockback",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "kohara:ignores_iframes",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "kohara:no_knockback",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "kohara:no_knockback_ignores_iframes",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "kohara:simulated_explosion",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "kohara:true_damage",
+        "text": "<gold>-${value}"
+      },
+      {
+        "type": "kohara:true_damage_difficulty_scaling",
+        "text": "<gold>-${value}"
+      },
+      {
+        "type": "kohara:true_damage_respects_resistance",
+        "text": "<gold>-${value}"
+      },
+      {
+        "type": "minecraft:arrow",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "minecraft:bad_respawn_point",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:cactus",
+        "text": "<dark_green>-${value}"
+      },
+      {
+        "type": "minecraft:campfire",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "minecraft:cramming",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:dragon_breath",
+        "text": "<purple>-${value}"
+      },
+      {
+        "type": "minecraft:drown",
+        "text": "<blue>-${value}"
+      },
+      {
+        "type": "minecraft:dry_out",
+        "text": "<blue>-${value}"
+      },
+      {
+        "type": "minecraft:ender_pearl",
+        "text": "<purple>-${value}"
+      },
+      {
+        "type": "minecraft:explosion",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:fall",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:falling_anvil",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:falling_block",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:falling_stalactite",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:fireball",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:fireworks",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:fly_into_wall",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:freeze",
+        "text": "<aqua>-${value}"
+      },
+      {
+        "type": "minecraft:generic",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "minecraft:generic_kill",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "minecraft:hot_floor",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "minecraft:in_fire",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "minecraft:in_wall",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:indirect_magic",
+        "text": "<purple>-${value}"
+      },
+      {
+        "type": "minecraft:lava",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:lightning_bolt",
+        "text": "<yellow>-${value}"
+      },
+      {
+        "type": "minecraft:mace_smash",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "minecraft:magic",
+        "text": "<purple>-${value}"
+      },
+      {
+        "type": "minecraft:mob_attack",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "minecraft:mob_attack_no_aggro",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "minecraft:mob_projectile",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "minecraft:on_fire",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "minecraft:out_of_world",
+        "text": "<black>-${value}"
+      },
+      {
+        "type": "minecraft:outside_border",
+        "text": "<black>-${value}"
+      },
+      {
+        "type": "minecraft:player_attack",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "minecraft:player_explosion",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:sonic_boom",
+        "text": "<blue>-${value}"
+      },
+      {
+        "type": "minecraft:spear",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:spit",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "minecraft:stalagmite",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:starve",
+        "text": "<dark_green>-${value}"
+      },
+      {
+        "type": "minecraft:sting",
+        "text": "<dark_green>-${value}"
+      },
+      {
+        "type": "minecraft:sulfur_cube_hot",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "minecraft:sweet_berry_bush",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:thorns",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "minecraft:thrown",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "minecraft:trident",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "minecraft:unattributed_fireball",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "minecraft:wind_charge",
+        "text": "<aqua>-${value}"
+      },
+      {
+        "type": "minecraft:wither",
+        "text": "<black>-${value}"
+      },
+      {
+        "type": "minecraft:wither_skull",
+        "text": "<black>-${value}"
+      },
+      {
+        "type": "polyfactory:experience_splash",
+        "text": "<green>-${value}"
+      },
+      {
+        "type": "stellarity:bloom",
+        "text": "<pink>-${value}"
+      },
+      {
+        "type": "stellarity:carcanet",
+        "text": "<yellow>-${value}"
+      },
+      {
+        "type": "stellarity:dot/frostburn",
+        "text": "<aqua>-${value}"
+      },
+      {
+        "type": "stellarity:dot/holy_flames",
+        "text": "<yellow>-${value}"
+      },
+      {
+        "type": "stellarity:dot/prismatic_inferno",
+        "text": "<pink>-${value}"
+      },
+      {
+        "type": "stellarity:dragonblade",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "stellarity:echo",
+        "text": "<purple>-${value}"
+      },
+      {
+        "type": "stellarity:electric",
+        "text": "<yellow>-${value}"
+      },
+      {
+        "type": "stellarity:empress_of_light/dash",
+        "text": "<pink>-${value}"
+      },
+      {
+        "type": "stellarity:empress_of_light/projectile",
+        "text": "<pink>-${value}"
+      },
+      {
+        "type": "stellarity:example",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "stellarity:fluffy_slice",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "stellarity:kaleidoscope",
+        "text": "<dark_red>-${value}"
+      },
+      {
+        "type": "stellarity:natures_wrath",
+        "text": "<dark_green>-${value}"
+      },
+      {
+        "type": "stellarity:prismember",
+        "text": "<pink>-${value}"
+      },
+      {
+        "type": "stellarity:shulking_spike",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "stonecutter_damage:stonecutter",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "takesapillage:archer_snipe",
+        "text": "<dark_aqua>-${value}"
+      },
+      {
+        "type": "takesapillage:legioner_slay",
+        "text": "<dark_gray>-${value}"
+      },
+      {
+        "type": "takesapillage:skirmisher_hack",
+        "text": "<gray>-${value}"
+      },
+      {
+        "type": "ubesdelight:kalan_burn",
+        "text": "<red>-${value}"
+      },
+      {
+        "type": "weaponsexpanded:degradation",
+        "text": "<white>-${value}"
+      },
+      {
+        "type": "weaponsexpanded:ritual",
+        "text": "<aqua>-${value}"
+      }
+    ]
+  ]
+}
